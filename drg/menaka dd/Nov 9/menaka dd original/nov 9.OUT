@@ -1,0 +1,89 @@
+
+
+ ETABS Ultimate C 64-bit 22.7.0 Build 4095 (Analysis Build 9993/64)             
+ File: H:\082_083\ward1\drg\menaka dd\Nov 9\menaka dd original\nov 9.OUT        
+                                                                     
+                                                                       
+
+ 3, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+           48.047181   48.047181     .000000     .000000     .000000  1.0763E+09
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      4061.706    4061.706    4646.304
+     Y      7306.233    7306.233    7069.951
+     Z     10972.800   10972.800   10972.800
+
+ 5, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+          126.109269  126.109269     .000000     .000000     .000000  3.7157E+09
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      5798.745    5798.745    7097.408
+     Y      6671.462    6671.462    7353.983
+     Z      7315.200    7315.200    7315.200
+
+ 7, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+          144.738419  144.738419     .000000     .000000     .000000  4.2906E+09
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      6701.860    6701.860    6563.581
+     Y      6308.937    6308.937    7086.060
+     Z      3657.600    3657.600    3657.600
+
+ D I S P L A C E M E N T   D E G R E E S   O F   F R E E D O M
+
+         (A) = Active DOF, equilibrium equation
+         (-) = Restrained DOF, reaction computed
+         (+) = Constrained DOF
+         (>) = External substructure DOF
+         ( ) = Null DOF
+
+  JOINTS              UX  UY  UZ  RX  RY  RZ
+       3 TO      54    +   +   A   A   A   +
+      55 TO      60    +   +               +
+      61 TO      64    +   +   A   A   A   +
+      65               +   +               +
+      66 TO      68    +   +   A   A   A   +
+      69 TO      70    +   +               +
+      71 TO      92    +   +   A   A   A   +
+      93               +   +               +
+     101 TO      87    +   +   A   A   A   +
+      88               +   +               +
+      89               +   +   A   A   A   +
+      90 TO     111    -   -   -   -   -   -
+      94 TO      83    +   +   A   A   A   +
+      84 TO     112    +   +   -   -   -   +
+    ~113 TO    ~732    A   A   A   A   A   A
+    NULL                                    
+
+  CONSTRAINTS         U1  U2  U3  R1  R2  R3
+ 3       TO 7          A   A               A

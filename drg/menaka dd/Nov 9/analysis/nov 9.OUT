@@ -1,0 +1,114 @@
+
+
+ ETABS Ultimate C 64-bit 22.7.0 Build 4095 (Analysis Build 9993/64)             
+ File: H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\nov 9.OUT                  
+                                                                     
+                                                                       
+
+ 6, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+           66.716945   66.716945     .000000     .000000     .000000  1.4344E+09
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      2469.210    2469.210    1576.999
+     Y      5591.270    5591.270    5580.457
+     Z     10972.800   10972.800   10972.800
+
+ 8, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+          184.580917  184.580917     .000000     .000000     .000000  5.1802E+09
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      5408.537    5408.537    6479.063
+     Y      5145.477    5145.477    4878.430
+     Z      7315.200    7315.200    7315.200
+
+ 10, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+          208.819121  208.819121     .000000     .000000     .000000  6.2869E+09
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      6114.556    6114.556    6467.501
+     Y      5112.394    5112.394    5484.791
+     Z      3657.600    3657.600    3657.600
+
+ D I S P L A C E M E N T   D E G R E E S   O F   F R E E D O M
+
+         (A) = Active DOF, equilibrium equation
+         (-) = Restrained DOF, reaction computed
+         (+) = Constrained DOF
+         (>) = External substructure DOF
+         ( ) = Null DOF
+
+  JOINTS              UX  UY  UZ  RX  RY  RZ
+       1               A   A   A   A   A   A
+       3 TO      23    +   +   A   A   A   +
+      25               A   A   A   A   A   A
+      26 TO      33    +   +   A   A   A   +
+      34               +   +   +   +   +   +
+      35 TO      70    +   +   A   A   A   +
+       2 TO      45    -   -   -   -   -   -
+      82 TO     105    +   +   A   A   A   +
+     106               +   +               +
+     107 TO     136    +   +   A   A   A   +
+     137               +   +   +   +   +   +
+      42               +   +   A   A   A   +
+      49 TO      52    +   +   +   +   +   +
+     128 TO     135    A   A   A   A   A   A
+     138 TO     140                         
+     141 TO     145    A   A   A   A   A   A
+     152 TO     153                         
+     154               A   A   A   A   A   A
+     155                                    
+     156 TO      78    +   +   A   A   A   +
+      40 TO      41    -   -   -   -   -   -
+      24 TO      39    A   A   A   A   A   A
+      43 TO      71                         
+      72 TO      74    A   A   A   A   A   A
+      79 TO      80                         
+      81               A   A   A   A   A   A
+      84                                    
+      96 TO     121    +   +   A   A   A   +
+     142               +   +               +
+     143 TO     149    +   +   A   A   A   +
+     150               +   +   +   +   +   +
+     151 TO     183    +   +   A   A   A   +
+     217 TO     253    A   A   A   A   A   A
+     178 TO     180    +   +   -   -   -   +
+    ~196 TO    ~197    A   A   A   A   A   A
+    ~198 TO    ~619    +   +   A   A   A   +
+    ~620               +   +   +   +   +   +
+    ~621 TO    ~830    +   +   A   A   A   +
+    ~831 TO    ~857    A   A   A   A   A   A
+    NULL                                    
+
+  CONSTRAINTS         U1  U2  U3  R1  R2  R3
+ 6       TO 10         A   A               A
+ ~LineCo                       A   A   A    
