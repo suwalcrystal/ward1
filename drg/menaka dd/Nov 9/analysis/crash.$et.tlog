@@ -1,0 +1,7 @@
+﻿Index was outside the bounds of the array.
+   at CSI.CSICommon.DX11.Graphics.Graphics.get_GraphicsData(Int32 index)
+   at CSI.CSICommon.DX11.Graphics.Graphics.FrameAnimation(Int32 index)
+   at CSI.CSICommon.DX11.Graphics.Graphics.RenderGraphicsData(Int32 index)
+   at abj.i(Object A_0, EventArgs A_1)
+   at System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   at System.Windows.Forms.NativeWindow.Callback(HWND hWnd, MessageId msg, WPARAM wparam, LPARAM lparam)

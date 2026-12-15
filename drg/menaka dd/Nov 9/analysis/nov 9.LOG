@@ -1,12 +1,12 @@
 
 
  ETABS Ultimate C 64-bit 22.7.0 Build 4095 (Analysis Build 9993/64)
- File: H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\nov 9.LOG
+ File: G:\2082_2083\drg\menaka dd\Nov 9\analysis\nov 9.LOG
 
 
 
 
- B E G I N   A N A L Y S I S                                2026/12/15  06:52:33
+ B E G I N   A N A L Y S I S                                2026/12/15  14:55:40
 
 
  RUNNING ANALYSIS AS A SEPARATE PROCESS
@@ -26,26 +26,26 @@
  UNITS (FORCE, LENGTH, TEMPERATURE, TIME)  = N, mm, °C, sec
  GRAVITATIONAL ACCELERATION                =    9806.650
 
- ADDRESSABLE PHYSICAL MEMORY (RAM)         =       3.899 GB
+ ADDRESSABLE PHYSICAL MEMORY (RAM)         =       7.719 GB
 
  PARALLELIZATION OF ANALYSIS OPERATIONS:
   (Env. variable SAPFIRE_NUM_THREADS not set)
- NUMBER OF THREADS: STATE (AUTOMATIC)      =           4
- NUMBER OF THREADS: STIFFNESS (AUTOMATIC)  =           4
- NUMBER OF THREADS: EVENT (AUTOMATIC)      =           4
- NUMBER OF THREADS: MOVE (AUTOMATIC)       =           4
- NUMBER OF THREADS: RESPONSE (AUTOMATIC)   =           4
- NUMBER OF THREADS: SOLVE (AUTOMATIC)      =           4
- NUMBER OF THREADS: FORM (AUTOMATIC)       =           4
+ NUMBER OF THREADS: STATE (AUTOMATIC)      =           6
+ NUMBER OF THREADS: STIFFNESS (AUTOMATIC)  =           6
+ NUMBER OF THREADS: EVENT (AUTOMATIC)      =           6
+ NUMBER OF THREADS: MOVE (AUTOMATIC)       =           6
+ NUMBER OF THREADS: RESPONSE (AUTOMATIC)   =           6
+ NUMBER OF THREADS: SOLVE (AUTOMATIC)      =           6
+ NUMBER OF THREADS: FORM (AUTOMATIC)       =           6
 
 
- E L E M E N T   F O R M A T I O N                                      06:52:33
+ E L E M E N T   F O R M A T I O N                                      14:55:40
 
 
  NUMBER OF COUPLED CONSTRAINT EQUATIONS    =           0
 
 
- L I N E A R   E Q U A T I O N   S O L U T I O N                        06:52:33
+ L I N E A R   E Q U A T I O N   S O L U T I O N                        14:55:40
 
  FORMING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
 
@@ -62,7 +62,7 @@
  ---------------------------------
 
 
- L I N E A R   S T A T I C   C A S E S                                  06:52:33
+ L I N E A R   S T A T I C   C A S E S                                  14:55:40
 
  USING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
 
@@ -84,7 +84,7 @@
  CASE: ~CHINESEY
 
 
- M U L T I - S T E P   L I N E A R   S T A T I C   A N A L Y S I S      06:52:33
+ M U L T I - S T E P   L I N E A R   S T A T I C   A N A L Y S I S      14:55:40
 
  CASE: EQX SLS
 
@@ -97,7 +97,7 @@
  NUMBER OF OUTPUT STEPS SAVED              =           3
 
 
- M U L T I - S T E P   L I N E A R   S T A T I C   A N A L Y S I S      06:52:33
+ M U L T I - S T E P   L I N E A R   S T A T I C   A N A L Y S I S      14:55:41
 
  CASE: EQY SLS
 
@@ -110,7 +110,7 @@
  NUMBER OF OUTPUT STEPS SAVED              =           3
 
 
- M U L T I - S T E P   L I N E A R   S T A T I C   A N A L Y S I S      06:52:33
+ M U L T I - S T E P   L I N E A R   S T A T I C   A N A L Y S I S      14:55:41
 
  CASE: EQX ULS
 
@@ -123,7 +123,7 @@
  NUMBER OF OUTPUT STEPS SAVED              =           3
 
 
- M U L T I - S T E P   L I N E A R   S T A T I C   A N A L Y S I S      06:52:33
+ M U L T I - S T E P   L I N E A R   S T A T I C   A N A L Y S I S      14:55:41
 
  CASE: EQY ULS
 
@@ -136,7 +136,7 @@
  NUMBER OF OUTPUT STEPS SAVED              =           3
 
 
- E I G E N   M O D A L   A N A L Y S I S                                06:52:33
+ E I G E N   M O D A L   A N A L Y S I S                                14:55:41
 
  CASE: MODAL
 
@@ -157,22 +157,22 @@
 
  Original stiffness at shift : EV= 0.0000000E+00, f=     .000000, T=  -INFINITY-
  Number of eigenvalues below shift =      0
- Found mode      1 of     12:  EV= 9.8197496E+01, f=    1.577140, T=    0.634059
- Found mode      2 of     12:  EV= 1.0764351E+02, f=    1.651255, T=    0.605600
- Found mode      3 of     12:  EV= 1.3954260E+02, f=    1.880068, T=    0.531896
- Found mode      4 of     12:  EV= 5.9173299E+02, f=    3.871534, T=    0.258296
- Found mode      5 of     12:  EV= 7.0574354E+02, f=    4.228084, T=    0.236514
- Found mode      6 of     12:  EV= 8.0514190E+02, f=    4.516025, T=    0.221434
- Found mode      7 of     12:  EV= 1.3327848E+03, f=    5.810321, T=    0.172108
- Found mode      8 of     12:  EV= 1.5181088E+03, f=    6.201141, T=    0.161261
- Found mode      9 of     12:  EV= 1.8722481E+03, f=    6.886552, T=    0.145211
- Found mode     10 of     12:  EV= 1.2847998E+05, f=   57.047662, T=    0.017529
- Found mode     11 of     12:  EV= 1.3822606E+05, f=   59.171842, T=    0.016900
- Found mode     12 of     12:  EV= 1.7863402E+05, f=   67.267025, T=    0.014866
+ Found mode      1 of     12:  EV= 8.3461786E+01, f=    1.453999, T=    0.687759
+ Found mode      2 of     12:  EV= 9.3322328E+01, f=    1.537492, T=    0.650410
+ Found mode      3 of     12:  EV= 1.2272879E+02, f=    1.763167, T=    0.567161
+ Found mode      4 of     12:  EV= 5.5496827E+02, f=    3.749335, T=    0.266714
+ Found mode      5 of     12:  EV= 6.5169405E+02, f=    4.062955, T=    0.246126
+ Found mode      6 of     12:  EV= 7.2855804E+02, f=    4.295881, T=    0.232781
+ Found mode      7 of     12:  EV= 1.3414904E+03, f=    5.829267, T=    0.171548
+ Found mode      8 of     12:  EV= 1.5414774E+03, f=    6.248686, T=    0.160034
+ Found mode      9 of     12:  EV= 1.9198487E+03, f=    6.973545, T=    0.143399
+ Found mode     10 of     12:  EV= 9.1541336E+04, f=   48.153599, T=    0.020767
+ Found mode     11 of     12:  EV= 9.9057069E+04, f=   50.091365, T=    0.019964
+ Found mode     12 of     12:  EV= 1.2734541E+05, f=   56.795220, T=    0.017607
 
  NUMBER OF EIGEN MODES FOUND               =          12
  NUMBER OF ITERATIONS PERFORMED            =           4
  NUMBER OF STIFFNESS SHIFTS                =           0
 
 
- A N A L Y S I S   C O M P L E T E                          2026/12/15  06:52:34
+ A N A L Y S I S   C O M P L E T E                          2026/12/15  14:55:41

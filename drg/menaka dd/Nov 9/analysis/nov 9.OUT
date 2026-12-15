@@ -1,7 +1,7 @@
 
 
  ETABS Ultimate C 64-bit 22.7.0 Build 4095 (Analysis Build 9993/64)             
- File: H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\nov 9.OUT                  
+ File: G:\2082_2083\drg\menaka dd\Nov 9\analysis\nov 9.OUT                      
                                                                      
                                                                        
 
@@ -15,12 +15,12 @@
 
                      TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
                   U1          U2          U3          R1          R2          R3
-           66.716945   66.716945     .000000     .000000     .000000  1.4344E+09
+           55.492374   55.492374     .000000     .000000     .000000  1.1793E+09
 
                      CENTER OF MASS
   GLOBAL          U1          U2          U3
-     X      2469.210    2469.210    1576.999
-     Y      5591.270    5591.270    5580.457
+     X      2346.989    2346.989    1575.626
+     Y      5519.434    5519.434    5579.650
      Z     10972.800   10972.800   10972.800
 
  8, CONSTR = RIGID, DOF = U1 U2 R3
@@ -33,12 +33,12 @@
 
                      TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
                   U1          U2          U3          R1          R2          R3
-          184.580917  184.580917     .000000     .000000     .000000  5.1802E+09
+          167.493405  167.493405     .000000     .000000     .000000  4.6543E+09
 
                      CENTER OF MASS
   GLOBAL          U1          U2          U3
-     X      5408.537    5408.537    6479.063
-     Y      5145.477    5145.477    4878.430
+     X      5327.918    5327.918    6478.828
+     Y      5189.509    5189.509    4878.558
      Z      7315.200    7315.200    7315.200
 
  10, CONSTR = RIGID, DOF = U1 U2 R3
@@ -51,12 +51,12 @@
 
                      TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
                   U1          U2          U3          R1          R2          R3
-          208.819121  208.819121     .000000     .000000     .000000  6.2869E+09
+          192.789061  192.789061     .000000     .000000     .000000  5.8037E+09
 
                      CENTER OF MASS
   GLOBAL          U1          U2          U3
-     X      6114.556    6114.556    6467.501
-     Y      5112.394    5112.394    5484.791
+     X      6123.636    6123.636    6467.528
+     Y      5140.527    5140.527    5484.873
      Z      3657.600    3657.600    3657.600
 
  D I S P L A C E M E N T   D E G R E E S   O F   F R E E D O M
