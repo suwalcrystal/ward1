@@ -1,7 +1,7 @@
 
 
  ETABS Ultimate C 64-bit 22.7.0 Build 4095 (Analysis Build 9993/64)             
- File: G:\2082_2083\drg\menaka dd\Nov 9\analysis\crash.OUT                      
+ File: H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.OUT                  
                                                                      
                                                                        
 
@@ -33,12 +33,12 @@
 
                      TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
                   U1          U2          U3          R1          R2          R3
-          168.945255  168.945255     .000000     .000000     .000000  4.6987E+09
+          168.842766  168.842766     .000000     .000000     .000000  4.6966E+09
 
                      CENTER OF MASS
   GLOBAL          U1          U2          U3
-     X      5334.065    5334.065    6478.846
-     Y      5186.467    5186.467    4878.549
+     X      5336.162    5336.162    6478.852
+     Y      5182.401    5182.401    4878.538
      Z      7315.200    7315.200    7315.200
 
  10, CONSTR = RIGID, DOF = U1 U2 R3
@@ -51,12 +51,12 @@
 
                      TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
                   U1          U2          U3          R1          R2          R3
-          194.240911  194.240911     .000000     .000000     .000000  5.8474E+09
+          193.889904  193.889904     .000000     .000000     .000000  5.8363E+09
 
                      CENTER OF MASS
   GLOBAL          U1          U2          U3
-     X      6123.035    6123.035    6467.526
-     Y      5138.247    5138.247    5484.867
+     X      6122.608    6122.608    6467.525
+     Y      5137.976    5137.976    5484.866
      Z      3657.600    3657.600    3657.600
 
  D I S P L A C E M E N T   D E G R E E S   O F   F R E E D O M
@@ -100,8 +100,8 @@
      143 TO     149    +   +   A   A   A   +
      150               +   +   +   +   +   +
      151 TO     183    +   +   A   A   A   +
-     217 TO     253    A   A   A   A   A   A
-     178 TO     180    +   +   -   -   -   +
+     189 TO     187    A   A   A   A   A   A
+     188 TO     195    +   +   -   -   -   +
     ~196 TO    ~197    A   A   A   A   A   A
     ~198 TO    ~619    +   +   A   A   A   +
     ~620               +   +   +   +   +   +

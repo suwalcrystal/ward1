@@ -1,4 +1,4 @@
-$ File G:\2082_2083\drg\menaka dd\Nov 9\analysis\crash.$et saved 12/15/2026 3:43:24 PM
+$ File H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.$et saved 16/12/2026 07:14:37
  
 $ PROGRAM INFORMATION
   PROGRAM  "ETABS"  VERSION "22.7.0"  
@@ -240,11 +240,11 @@ $ POINT COORDINATES
   POINT "100"  4267.2 4572 
   POINT "101"  9753.6 4572 
   POINT "102"  11226.8 6959.6 
-  POINT "99"  7797.8 4572 2733.4
-  POINT "103"  7797.8 0 2733.4
-  POINT "107"  11226.8 0 2733.4
-  POINT "108"  11226.8 4572 2733.4
-  POINT "109"  11226.8 9093.2 2733.4
+  POINT "98"  7797.8 0 2733.4
+  POINT "104"  7797.8 4572 2733.4
+  POINT "105"  11226.8 0 2733.4
+  POINT "107"  11226.8 4572 2733.4
+  POINT "108"  11226.8 9093.2 2733.4
 
 $ LINE CONNECTIVITIES
   LINE  "C13"  COLUMN  "47"  "47"  1
@@ -259,11 +259,11 @@ $ LINE CONNECTIVITIES
   LINE  "C22"  COLUMN  "65"  "65"  1
   LINE  "C23"  COLUMN  "66"  "66"  1
   LINE  "C24"  COLUMN  "67"  "67"  1
-  LINE  "C1"  COLUMN  "63"  "99"  1
-  LINE  "C2"  COLUMN  "62"  "103"  1
-  LINE  "C3"  COLUMN  "65"  "107"  1
-  LINE  "C4"  COLUMN  "66"  "108"  1
-  LINE  "C5"  COLUMN  "67"  "109"  1
+  LINE  "C1"  COLUMN  "62"  "98"  1
+  LINE  "C2"  COLUMN  "63"  "104"  1
+  LINE  "C3"  COLUMN  "65"  "105"  1
+  LINE  "C4"  COLUMN  "66"  "107"  1
+  LINE  "C5"  COLUMN  "67"  "108"  1
   LINE  "B35"  BEAM  "47"  "48"  0
   LINE  "B36"  BEAM  "48"  "51"  0
   LINE  "B37"  BEAM  "59"  "60"  0
@@ -588,18 +588,18 @@ $ LINE ASSIGNS
   LINEASSIGN  "B75"  "Story2"  SECTION "wall"  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B76"  "Story2"  SECTION "wall"  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B77"  "Story2"  SECTION "wall"  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "C13"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "C14"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "C15"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "C16"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "C17"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "C18"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "C21"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "C1"  "Story3"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "C2"  "Story3"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "C3"  "Story3"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "C4"  "Story3"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "C5"  "Story3"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "C15"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "C18"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "C17"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "C16"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "C14"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "C13"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "C21"  "Story4"  SECTION "C 16""*16"""  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
 
 $ AREA ASSIGNS
   AREAASSIGN  "F1"  "Story1"  SECTION "Slab 6"""  DIAPH  "D1"  OBJMESHTYPE "MESHN1XN2"  MESHFLOORN1 4 MESHFLOORN2 4 ADDRESTRAINT "No"  CARDINALPOINT "TOP"  TRANSFORMSTIFFNESSFOROFFSETS "No"  
@@ -680,46 +680,46 @@ $ POINT OBJECT LOADS
 
 $ FRAME OBJECT LOADS
   LINELOAD  "B35"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 12.09
-  LINELOAD  "B38"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 5.56
+  LINELOAD  "B38"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 5.52
   LINELOAD  "B40"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 6.05
-  LINELOAD  "B41"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.13
-  LINELOAD  "B42"  "Story1"  TYPE "TRAPF"  DIR "GRAV"  LC "9"" wall"  FSTART 14.84  FEND 14.84  RDSTART 0  RDEND 0.2752809  
+  LINELOAD  "B41"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.04
+  LINELOAD  "B42"  "Story1"  TYPE "TRAPF"  DIR "GRAV"  LC "9"" wall"  FSTART 14.72  FEND 14.72  RDSTART 0  RDEND 0.2752809  
   LINELOAD  "B43"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 12.09
-  LINELOAD  "B44"  "Story1"  TYPE "TRAPF"  DIR "GRAV"  LC "9"" wall"  FSTART 11.13  FEND 11.13  RDSTART 0.22346368  RDEND 1  
+  LINELOAD  "B44"  "Story1"  TYPE "TRAPF"  DIR "GRAV"  LC "9"" wall"  FSTART 11.04  FEND 11.04  RDSTART 0.22346368  RDEND 1  
   LINELOAD  "B44"  "Story1"  TYPE "TRAPF"  DIR "GRAV"  LC "9"" wall"  FSTART 12.09  FEND 12.09  RDSTART 0  RDEND 0.22346368  
-  LINELOAD  "B45"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.13
-  LINELOAD  "B46"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.84
-  LINELOAD  "B47"  "Story1"  TYPE "TRAPF"  DIR "GRAV"  LC "partition wall"  FSTART 7.42  FEND 7.42  RDSTART 0.74860334  RDEND 1  
-  LINELOAD  "B48"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 7.42
-  LINELOAD  "B49"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.13
-  LINELOAD  "B50"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.13
-  LINELOAD  "B51"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.13
-  LINELOAD  "B53"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.84
+  LINELOAD  "B45"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.04
+  LINELOAD  "B46"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.72
+  LINELOAD  "B47"  "Story1"  TYPE "TRAPF"  DIR "GRAV"  LC "partition wall"  FSTART 7.36  FEND 7.36  RDSTART 0.74860334  RDEND 1  
+  LINELOAD  "B48"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 7.36
+  LINELOAD  "B49"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.04
+  LINELOAD  "B50"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.04
+  LINELOAD  "B51"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.04
+  LINELOAD  "B53"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.72
   LINELOAD  "B54"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 2.1
-  LINELOAD  "B55"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.84
+  LINELOAD  "B55"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.72
   LINELOAD  "B57"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 2.1
   LINELOAD  "B58"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 2.1
   LINELOAD  "B61"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 2.1
   LINELOAD  "B63"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 2.1
   LINELOAD  "B64"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 2.1
-  LINELOAD  "B66"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.84
+  LINELOAD  "B66"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.72
   LINELOAD  "B66"  "Story1"  TYPE "TRAPF"  DIR "GRAV"  LC "partition wall"  FSTART 2.1  FEND 2.1  RDSTART 0.37209302  RDEND 1  
   LINELOAD  "B68"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 2.1
   LINELOAD  "B70"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 6.05
   LINELOAD  "B71"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 6.05
   LINELOAD  "B74"  "Story1"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 6.05
   LINELOAD  "B35"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 12.09
-  LINELOAD  "B38"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 5.56
+  LINELOAD  "B38"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 5.52
   LINELOAD  "B40"  "Story2"  TYPE "TRAPF"  DIR "GRAV"  LC "partition wall"  FSTART 6.05  FEND 6.05  RDSTART 0.26404494  RDEND 1  
   LINELOAD  "B43"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 12.09
-  LINELOAD  "B44"  "Story2"  TYPE "TRAPF"  DIR "GRAV"  LC "9"" wall"  FSTART 12.09  FEND 12.09  RDSTART 0  RDEND 0.2122905  
-  LINELOAD  "B46"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.84
-  LINELOAD  "B49"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.13
-  LINELOAD  "B50"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.13
-  LINELOAD  "B51"  "Story2"  TYPE "TRAPF"  DIR "GRAV"  LC "partition wall"  FSTART 5.56  FEND 5.56  RDSTART 0  RDEND 0.5703704  
-  LINELOAD  "B53"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.84
+  LINELOAD  "B44"  "Story2"  TYPE "TRAPF"  DIR "GRAV"  LC "9"" wall"  FSTART 12.09  FEND 12.09  RDSTART 0  RDEND 0.22346368  
+  LINELOAD  "B46"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.72
+  LINELOAD  "B49"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.04
+  LINELOAD  "B50"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 11.04
+  LINELOAD  "B51"  "Story2"  TYPE "TRAPF"  DIR "GRAV"  LC "partition wall"  FSTART 5.52  FEND 5.52  RDSTART 0  RDEND 0.5703704  
+  LINELOAD  "B53"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.72
   LINELOAD  "B54"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 2.1
-  LINELOAD  "B55"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.84
+  LINELOAD  "B55"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "9"" wall"  FVAL 14.72
   LINELOAD  "B57"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 2.1
   LINELOAD  "B58"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 2.1
   LINELOAD  "B61"  "Story2"  TYPE "UNIFF"  DIR "GRAV"  LC "partition wall"  FVAL 2.1
@@ -1743,6 +1743,35 @@ ETABS Ultimate C  22.7.0 File saved as G:\2082_2083\drg\menaka dd\Nov 9\analysis
 ETABS Ultimate C  22.7.0 File saved as G:\2082_2083\drg\menaka dd\Nov 9\analysis\crash.EDB at 12/15/2026 3:41:59 PM
 ETABS Ultimate C  22.7.0 File saved as G:\2082_2083\drg\menaka dd\Nov 9\analysis\crash.EDB at 12/15/2026 3:43:02 PM
 ETABS Ultimate C  22.7.0 File saved as G:\2082_2083\drg\menaka dd\Nov 9\analysis\crash.EDB at 12/15/2026 3:43:24 PM
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:07:16
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:07:21
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:07:26
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:07:26
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:07:39
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:16:40
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:16:45
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:16:45
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:16:49
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:22:14
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:22:17
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:22:17
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:22:21
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:25:14
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:25:17
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:25:17
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:25:22
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 21:39:08
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 22:25:04
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 22:35:40
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 22:35:45
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 22:35:45
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 22:35:57
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 15/12/2026 23:10:29
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 16/12/2026 04:35:02
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 16/12/2026 04:35:07
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 16/12/2026 04:35:07
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 16/12/2026 04:35:13
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\Nov 9\analysis\crash.EDB at 16/12/2026 07:14:36
   ENDCOMMENTS  
 
   END
