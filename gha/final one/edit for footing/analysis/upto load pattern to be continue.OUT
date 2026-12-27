@@ -1,0 +1,143 @@
+
+
+ ETABS Ultimate C 64-bit 22.7.0 Build 4095 (Analysis Build 9993/64)             
+ File: H:\082_083\ward1\gha\fi...g\analysis\upto load pattern to be continue.OUT
+                                                                     
+                                                                       
+
+ 5, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+           23.001718   23.001718     .000000     .000000     .000000  1.3364E+08
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      1974.861    1974.861    2271.757
+     Y      1686.119    1686.119    1709.951
+     Z     14224.000   14224.000   14224.000
+
+ 9, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+           48.618776   48.618776     .000000     .000000     .000000  4.8815E+08
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      3204.191    3204.191    3610.263
+     Y      1391.832    1391.832  948.849746
+     Z     11379.200   11379.200   11379.200
+
+ 13, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+           54.943413   54.943413     .000000     .000000     .000000  5.8933E+08
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      3702.450    3702.450    3691.459
+     Y      1244.761    1244.761  388.510967
+     Z      8534.400    8534.400    8534.400
+
+ 17, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+           54.943413   54.943413     .000000     .000000     .000000  5.8933E+08
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      3702.450    3702.450    3691.459
+     Y      1244.761    1244.761  388.510967
+     Z      5689.600    5689.600    5689.600
+
+ 21, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+           48.263468   48.263468     .000000     .000000     .000000  5.0050E+08
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      3703.943    3703.943    3648.605
+     Y      1536.419    1536.419    1044.795
+     Z      2844.800    2844.800    2844.800
+
+ D I S P L A C E M E N T   D E G R E E S   O F   F R E E D O M
+
+         (A) = Active DOF, equilibrium equation
+         (-) = Restrained DOF, reaction computed
+         (+) = Constrained DOF
+         (>) = External substructure DOF
+         ( ) = Null DOF
+
+  JOINTS              UX  UY  UZ  RX  RY  RZ
+       1               -   -   -   -   -   -
+       2               +   +   A   A   A   +
+       3               -   -   -   -   -   -
+       4               +   +   A   A   A   +
+       5               -   -   -   -   -   -
+       6               +   +   A   A   A   +
+       7               -   -   -   -   -   -
+       8               +   +   A   A   A   +
+       9               -   -   -   -   -   -
+      10               A   A   A   A   A   A
+      11               -   -   -   -   -   -
+      12               +   +   A   A   A   +
+      13               -   -   -   -   -   -
+      14               +   +   A   A   A   +
+      15               -   -   -   -   -   -
+      16               +   +   A   A   A   +
+      17               -   -   -   -   -   -
+      18               A   A   A   A   A   A
+      19 TO      25    +   +   A   A   A   +
+      26               A   A   A   A   A   A
+      27 TO      29    +   +   A   A   A   +
+      30               A   A   A   A   A   A
+      31 TO      35    +   +   A   A   A   +
+      36               A   A   A   A   A   A
+      37 TO      39    +   +   A   A   A   +
+      40               A   A   A   A   A   A
+      41 TO      45    +   +   A   A   A   +
+      46               A   A   A   A   A   A
+      47 TO      49    +   +   A   A   A   +
+      50               A   A   A   A   A   A
+      51 TO      80    +   +   A   A   A   +
+      59 TO      83    +   +   -   -   -   +
+     ~84 TO    ~479    +   +   A   A   A   +
+    NULL                                    
+
+  CONSTRAINTS         U1  U2  U3  R1  R2  R3
+ 5       TO 21         A   A               A

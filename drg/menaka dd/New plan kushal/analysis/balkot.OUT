@@ -1,0 +1,145 @@
+
+
+ ETABS Ultimate C 64-bit 22.7.0 Build 4095 (Analysis Build 9993/64)             
+ File: H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.OUT       
+                                                                     
+                                                                       
+
+ 4, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+           52.031530   52.031530     .000000     .000000     .000000  7.5519E+08
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      5205.702    5205.702    4328.744
+     Y      7247.708    7247.708    7069.881
+     Z     11379.200   11379.200   11379.200
+
+ 7, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+           99.612281   99.612281     .000000     .000000     .000000  2.1677E+09
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      5074.077    5074.077    4395.800
+     Y      6100.990    6100.990    5503.794
+     Z      8534.400    8534.400    8534.400
+
+ 10, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+          116.810698  116.810698     .000000     .000000     .000000  2.6036E+09
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      4916.062    4916.062    5019.386
+     Y      5673.293    5673.293    5504.310
+     Z      5689.600    5689.600    5689.600
+
+ 13, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+          121.725626  121.725626     .000000     .000000     .000000  2.7795E+09
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      4977.355    4977.355    4855.033
+     Y      5524.814    5524.814    5584.092
+     Z      2844.800    2844.800    2844.800
+
+ D I S P L A C E M E N T   D E G R E E S   O F   F R E E D O M
+
+         (A) = Active DOF, equilibrium equation
+         (-) = Restrained DOF, reaction computed
+         (+) = Constrained DOF
+         (>) = External substructure DOF
+         ( ) = Null DOF
+
+  JOINTS              UX  UY  UZ  RX  RY  RZ
+       1               -   -   -   -   -   -
+       2               +   +   A   A   A   +
+       3               -   -   -   -   -   -
+       4               +   +   A   A   A   +
+       5               -   -   -   -   -   -
+       6               +   +   A   A   A   +
+       7               -   -   -   -   -   -
+       8               +   +   A   A   A   +
+       9               -   -   -   -   -   -
+      10               +   +   A   A   A   +
+      11               -   -   -   -   -   -
+      12               +   +   A   A   A   +
+      13               -   -   -   -   -   -
+      14               +   +   A   A   A   +
+      15               -   -   -   -   -   -
+      16               +   +   A   A   A   +
+      17               -   -   -   -   -   -
+      18               +   +   A   A   A   +
+      19               -   -   -   -   -   -
+      20               +   +   A   A   A   +
+      21               -   -   -   -   -   -
+      22               +   +   A   A   A   +
+      23               -   -   -   -   -   -
+      24 TO      27    +   +   A   A   A   +
+      29               +   +               +
+      30 TO      33    +   +   A   A   A   +
+      25 TO      26    -   -   -   -   -   -
+      28 TO      32    A   A   A   A   A   A
+      34 TO      39                         
+      40 TO      41    A   A   A   A   A   A
+      42 TO      68    +   +   A   A   A   +
+      69               +   +               +
+      70 TO      76    +   +   A   A   A   +
+      77               +   +               +
+      78 TO     105    +   +   A   A   A   +
+     106               +   +               +
+     107 TO     113    +   +   A   A   A   +
+     114               +   +               +
+     115 TO     148    +   +   A   A   A   +
+     149               +   +               +
+     154 TO     171    +   +   A   A   A   +
+     172 TO     173    +   +               +
+     174 TO     182    +   +   A   A   A   +
+     183 TO     184    A   A   A   A   A   A
+     185 TO     190                         
+     191 TO     192    A   A   A   A   A   A
+     193               +   +   A   A   A   +
+     194 TO     195    A   A   A   A   A   A
+     196 TO     201                         
+     202 TO     203    A   A   A   A   A   A
+      53 TO      98    +   +   -   -   -   +
+    ~180 TO    ~757    +   +   A   A   A   +
+    ~758 TO    ~759    A   A   A   A   A   A
+    NULL                                    
+
+  CONSTRAINTS         U1  U2  U3  R1  R2  R3
+ 4       TO 13         A   A               A
