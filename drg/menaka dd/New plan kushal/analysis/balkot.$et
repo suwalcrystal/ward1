@@ -1,4 +1,4 @@
-$ File H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.$et saved 27/12/2026 07:20:37
+$ File H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.$et saved 28/12/2026 03:39:25
  
 $ PROGRAM INFORMATION
   PROGRAM  "ETABS"  VERSION "22.7.0"  
@@ -18,15 +18,15 @@ $ STORIES - IN SEQUENCE FROM TOP
 
 $ GRIDS
   GRIDSYSTEM "G1"  TYPE "CARTESIAN"  BUBBLESIZE 1250 TOPSTORY "Story4"  BOTTOMSTORY "Base"  
-  GRID "G1"  LABEL "A"  DIR "X"  COORD 0 VISIBLE "Yes"  BUBBLELOC "End"  
-  GRID "G1"  LABEL "B"  DIR "X"  COORD 1625.6 VISIBLE "Yes"  BUBBLELOC "End"  
-  GRID "G1"  LABEL "C"  DIR "X"  COORD 4114.8 VISIBLE "Yes"  BUBBLELOC "End"  
-  GRID "G1"  LABEL "D"  DIR "X"  COORD 8331.2 VISIBLE "Yes"  BUBBLELOC "End"  
-  GRID "G1"  LABEL "1"  DIR "Y"  COORD 0 VISIBLE "Yes"  BUBBLELOC "Start"  
-  GRID "G1"  LABEL "2"  DIR "Y"  COORD 3124.2 VISIBLE "Yes"  BUBBLELOC "Start"  
-  GRID "G1"  LABEL "3"  DIR "Y"  COORD 7747 VISIBLE "Yes"  BUBBLELOC "Start"  
-  GRID "G1"  LABEL "4"  DIR "Y"  COORD 11811 VISIBLE "Yes"  BUBBLELOC "Start"  
-  GRID "G1"  LABEL "5"  DIR "Y"  COORD 12471.4 VISIBLE "Yes"  BUBBLELOC "Start"  
+  GRID "G1"  LABEL "A"  DIR "X"  COORD 0 VISIBLE "Yes"  BUBBLELOC "Both"  
+  GRID "G1"  LABEL "B"  DIR "X"  COORD 1625.6 VISIBLE "Yes"  BUBBLELOC "Both"  
+  GRID "G1"  LABEL "C"  DIR "X"  COORD 4114.8 VISIBLE "Yes"  BUBBLELOC "Both"  
+  GRID "G1"  LABEL "D"  DIR "X"  COORD 8331.2 VISIBLE "Yes"  BUBBLELOC "Both"  
+  GRID "G1"  LABEL "1"  DIR "Y"  COORD 0 VISIBLE "Yes"  BUBBLELOC "Both"  
+  GRID "G1"  LABEL "2"  DIR "Y"  COORD 3124.2 VISIBLE "Yes"  BUBBLELOC "Both"  
+  GRID "G1"  LABEL "3"  DIR "Y"  COORD 7747 VISIBLE "Yes"  BUBBLELOC "Both"  
+  GRID "G1"  LABEL "4"  DIR "Y"  COORD 11811 VISIBLE "Yes"  BUBBLELOC "Both"  
+  GRID "G1"  LABEL "5"  DIR "Y"  COORD 12471.4 VISIBLE "Yes"  BUBBLELOC "Both"  
   REFERENCEPOINT  "G1"  X 0 Y 0 VISIBLE "No"  
 
 $ DIAPHRAGM NAMES
@@ -95,15 +95,18 @@ $ REBAR DEFINITIONS
 
 $ FRAME SECTIONS
   FRAMESECTION  "wall"  MATERIAL "Masonry"  SHAPE "Concrete Rectangular"  D 1 B 1 
-  FRAMESECTION  "C 14""*14"""  MATERIAL "M20"  SHAPE "Concrete Rectangular"  D 355.6 B 355.6 
+  FRAMESECTION  "C 14""*14"""  MATERIAL "M25"  SHAPE "Concrete Rectangular"  D 355.6 B 355.6 
   FRAMESECTION  "B 9""*14"""  MATERIAL "M20"  SHAPE "Concrete Rectangular"  D 355.6 B 228.6 
+  FRAMESECTION  "BM25 9""X14"""  MATERIAL "M25"  SHAPE "Concrete Rectangular"  D 355.6 B 228.6 
   FRAMESECTION  "wall"  I2MOD 0.45 I3MOD 0.45 
   FRAMESECTION  "C 14""*14"""  I2MOD 0.7 I3MOD 0.7 
   FRAMESECTION  "B 9""*14"""  I2MOD 0.35 I3MOD 0.35 
+  FRAMESECTION  "BM25 9""X14"""  I2MOD 0.35 I3MOD 0.35 
 
 $ CONCRETE SECTIONS
   CONCRETESECTION  "C 14""*14"""  LONGBARMATERIAL "HYSD500"  CONFINEBARMATERIAL "HYSD500"  TYPE "Column"  PATTERN "R-3-3"  TRANSREINF "TIES"  DESIGNCHECK "DESIGN"  COVER 54.1 LONGBARAREA 201.1 CONFINEBARAREA 50.3 CONFINEBARSPACING 150 NUMCONFINEBARS3 3 NUMCONFINEBARS2 3 
   CONCRETESECTION  "B 9""*14"""  LONGBARMATERIAL "HYSD500"  CONFINEBARMATERIAL "HYSD500"  TYPE "Beam"  COVERTOP 41.4 COVERBOTTOM 41.4 ATI 0 ABI 0 ATJ 0 ABJ 0 
+  CONCRETESECTION  "BM25 9""X14"""  LONGBARMATERIAL "HYSD500"  CONFINEBARMATERIAL "HYSD500"  TYPE "Beam"  COVERTOP 41.4 COVERBOTTOM 41.4 ATI 0 ABI 0 ATJ 0 ABJ 0 
 
 $ TENDON SECTIONS
   TENDONSECTION  "Tendon1"  MATERIAL  "Tendon"  STRANDAREA  98.70948
@@ -365,8 +368,8 @@ $ LINE ASSIGNS
   LINEASSIGN  "C10"  "Story1"  SECTION "C 14""*14"""  CARDINALPT 5  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "C11"  "Story1"  SECTION "C 14""*14"""  CARDINALPT 5  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "C12"  "Story1"  SECTION "C 14""*14"""  CARDINALPT 5  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "C13"  "Story1"  SECTION "C 14""*14"""  CARDINALPT 5  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "C22"  "Story1"  SECTION "C 14""*14"""  CARDINALPT 5  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "C13"  "Story1"  SECTION "C 14""*14"""  PROPMODI22 0.7 PROPMODI33 0.7 CARDINALPT 5  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "C22"  "Story1"  SECTION "C 14""*14"""  PROPMODI22 0.7 PROPMODI33 0.7 CARDINALPT 5  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "C23"  "Story1"  SECTION "C 14""*14"""  CARDINALPT 5  MINNUMSTA 3 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B7"  "Story1"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B8"  "Story1"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
@@ -379,12 +382,12 @@ $ LINE ASSIGNS
   LINEASSIGN  "B21"  "Story1"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B22"  "Story1"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B24"  "Story1"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "B25"  "Story1"  SECTION "B 9""*14"""  PROPMODT 0.5 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "B25"  "Story1"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B26"  "Story1"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "B27"  "Story1"  SECTION "B 9""*14"""  PROPMODT 0.5 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "B28"  "Story1"  SECTION "B 9""*14"""  PROPMODT 0.5 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "B48"  "Story1"  SECTION "B 9""*14"""  PROPMODT 0.5 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "B29"  "Story1"  SECTION "B 9""*14"""  PROPMODT 0.5 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "B27"  "Story1"  SECTION "B 9""*14"""  PROPMODT 0.6 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "B28"  "Story1"  SECTION "B 9""*14"""  PROPMODT 0.6 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "B48"  "Story1"  SECTION "B 9""*14"""  PROPMODT 0.6 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "B29"  "Story1"  SECTION "B 9""*14"""  PROPMODT 0.6 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B1"  "Story1"  SECTION "wall"  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B2"  "Story1"  SECTION "wall"  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B3"  "Story1"  SECTION "wall"  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
@@ -418,7 +421,7 @@ $ LINE ASSIGNS
   LINEASSIGN  "B26"  "Story3"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B27"  "Story3"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B28"  "Story3"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "B48"  "Story3"  SECTION "B 9""*14"""  PROPMODT 0.5 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "B48"  "Story3"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B29"  "Story3"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B5"  "Story3"  SECTION "wall"  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B6"  "Story3"  SECTION "wall"  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
@@ -442,15 +445,15 @@ $ LINE ASSIGNS
   LINEASSIGN  "B16"  "Story2"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B17"  "Story2"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B19"  "Story2"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "B21"  "Story2"  SECTION "B 9""*14"""  PROPMODT 0.5 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "B21"  "Story2"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B22"  "Story2"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B24"  "Story2"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B25"  "Story2"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B26"  "Story2"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "B27"  "Story2"  SECTION "B 9""*14"""  PROPMODT 0.5 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "B28"  "Story2"  SECTION "B 9""*14"""  PROPMODT 0.5 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "B48"  "Story2"  SECTION "B 9""*14"""  PROPMODT 0.5 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
-  LINEASSIGN  "B29"  "Story2"  SECTION "B 9""*14"""  PROPMODT 0.5 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "B27"  "Story2"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "B28"  "Story2"  SECTION "B 9""*14"""  PROPMODT 0.6 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "B48"  "Story2"  SECTION "B 9""*14"""  PROPMODT 0.6 CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
+  LINEASSIGN  "B29"  "Story2"  SECTION "B 9""*14"""  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B5"  "Story2"  SECTION "wall"  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B6"  "Story2"  SECTION "wall"  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
   LINEASSIGN  "B9"  "Story2"  SECTION "wall"  CARDINALPT 8  MAXSTASPC 500 AUTOMESH "YES"  MESHATINTERSECTIONS "YES"  
@@ -745,7 +748,7 @@ $ ANALYSIS OPTIONS
   AUTOMESHOPTIONS  MESHTYPE  "GENERAL"  FLOORMESHMAXSIZE  1250 WALLMESHMAXSIZE  1250 
 
 $ MASS SOURCE
-  MASSSOURCE  "MsSrc1"    INCLUDEELEMENTS "No"    INCLUDEADDEDMASS "No"    INCLUDELOADS "Yes"    INCLUDEMOVE "No"    INCLUDELATERALMASS "Yes"    INCLUDEVERTICALMASS "No"    LUMPATSTORIES "Yes"    ISDEFAULT "Yes"  
+  MASSSOURCE  "MsSrc1"    INCLUDEELEMENTS "No"    INCLUDEADDEDMASS "Yes"    INCLUDELOADS "Yes"    INCLUDEMOVE "No"    INCLUDELATERALMASS "Yes"    INCLUDEVERTICALMASS "No"    LUMPATSTORIES "Yes"    ISDEFAULT "Yes"  
   MASSSOURCELOAD  "MsSrc1"  "Dead"  1 
   MASSSOURCELOAD  "MsSrc1"  "Live"  0.3 
   MASSSOURCELOAD  "MsSrc1"  "9"" wall"  1 
@@ -889,7 +892,6 @@ $ LOAD COMBINATIONS
   COMBO "0.9DL -EQyULS"  LOADCASE "water tank"  SF 0.9 
   COMBO "0.9DL -EQyULS"  LOADCASE "EQy ULS"  SF -1 
   COMBO "envelope"  TYPE "Envelope"  
-  COMBO "envelope"  DESIGN "Concrete"  COMBOTYPE "Strength"  
   COMBO "envelope"  LOADCOMBO "1.2DL+1.5LL"  SF 1 
   COMBO "envelope"  LOADCOMBO "DL +YLL+EQxULS"  SF 1 
   COMBO "envelope"  LOADCOMBO "DL +YLL-EQxULS"  SF 1 
@@ -1479,6 +1481,65 @@ ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan k
 ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 07:18:30
 ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 07:18:35
 ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 07:20:37
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 09:57:47
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 09:57:50
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 09:57:50
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 09:58:00
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 09:58:04
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:03:44
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:03:48
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:03:48
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:03:52
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:03:56
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:07:24
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:07:26
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:07:26
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:07:30
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:07:34
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:20:37
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:20:40
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:20:40
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:20:44
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:20:49
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:29:32
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:29:35
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:29:35
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:29:39
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:29:42
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:31:15
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:31:18
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:31:18
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:31:22
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:31:26
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:32:50
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:32:53
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:32:53
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:32:57
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:33:02
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:35:53
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:35:56
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:35:56
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:35:59
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:36:04
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:37:55
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:37:58
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:37:58
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:38:01
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:38:06
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:38:49
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:38:53
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:38:53
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:38:57
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:39:04
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 10:51:51
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 11:37:02
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 12:36:56
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 14:05:06
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 14:05:10
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 14:05:10
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 14:05:22
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 27/12/2026 14:05:25
+ETABS Ultimate C  22.7.0 File saved as H:\082_083\ward1\drg\menaka dd\New plan kushal\analysis\balkot.EDB at 28/12/2026 03:39:24
   ENDCOMMENTS  
 
   END
